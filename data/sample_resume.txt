@@ -1,0 +1,28 @@
+Aarav Mehta
+Backend Engineer | Bengaluru, India
+Email: aarav.mehta@example.com
+
+Summary
+Backend software engineer with 3.5 years of experience building reliable Python APIs and data pipelines. Currently exploring LLM application engineering through hands-on side projects.
+
+Skills
+Languages & Frameworks: Python, FastAPI, SQL
+Databases & Caching: PostgreSQL, Redis
+DevOps & Testing: Docker, Git, GitHub Actions, pytest
+AI / LLM: OpenAI API, structured JSON outputs, prompt engineering
+
+Experience
+Software Engineer (Backend) — PayPulse Technologies (2023 - Present)
+- Built async FastAPI microservices processing 40k+ daily transactions in Python.
+- Optimized PostgreSQL indexes and connection pooling, cutting p95 latency from 620ms to 140ms.
+- Containerized 6 backend services with Docker and automated CI checks with pytest.
+- Added Redis caching for hot merchant lookups, reducing database read load by 35%.
+
+Junior Software Engineer — CloudCart Systems (2022 - 2023)
+- Maintained REST APIs in Python and wrote integration tests for checkout workflows.
+- Fixed recurring SQL query deadlocks during peak traffic sales events.
+
+Projects
+Support Ticket Triage Assistant (2024 - Present)
+- Built a support ticket classifier using structured JSON outputs via the OpenAI API.
+- Added basic unit tests for schema validation and fallback error handling.

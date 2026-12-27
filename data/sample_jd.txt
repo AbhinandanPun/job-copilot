@@ -1,0 +1,22 @@
+Senior Backend & AI Engineer
+Company: Northstar Fintech
+Location: Bengaluru / Hybrid
+
+About the Role
+We are looking for a Senior Backend & AI Engineer (4+ years experience) to build production Python services and reliable LLM-powered internal tools for our risk and operations teams.
+
+Key Responsibilities
+- Build production Python/FastAPI backend APIs for high-throughput financial workflows.
+- Design reliable LLM pipelines with structured outputs, validation, and observability.
+- Optimize PostgreSQL queries and data ingestion jobs.
+- Collaborate with product teams to evaluate model quality before rollout.
+
+Must-Have Skills
+- Strong proficiency in Python and FastAPI.
+- Production experience with PostgreSQL.
+- Hands-on experience with LLM API integration (prompting, structured outputs, error handling).
+- Experience containerizing and deploying services with Docker.
+
+Nice-to-Have Skills
+- Kubernetes orchestration experience.
+- Familiarity with LLM evaluation frameworks (evals) and automated regression testing.
